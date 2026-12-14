@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: bia-pequenos-exploradores
+    runtime: static
+    buildCommand: "echo 'Static website: no build needed'"
+    staticPublishPath: .
